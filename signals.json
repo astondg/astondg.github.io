@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T18:11:23.725Z",
+  "generatedAt": "2026-11-29T00:29:10.411Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-11-28T12:13:23Z"
+        "pushedAt": "2026-11-28T18:11:24Z"
       },
       {
         "name": "next-departure",
@@ -79,6 +79,13 @@
     ],
     "recent": [
       {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(itineraries): copy script reads a scratch source and keeps connector links (#1407)",
+        "url": "https://github.com/astondg/trip-planner/commit/2c838b7352e171bf10dfdebe8e6c1bb813b66e4b",
+        "at": "2026-11-28T22:49:33Z"
+      },
+      {
         "repo": "astondg/home-dashboard",
         "label": "JotCal",
         "message": "1.4.10 changelogs: match canon (no trailing newline)",
@@ -107,13 +114,6 @@
         "at": "2026-11-22T09:34:45Z"
       },
       {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "ci(e2e): pin the smoke job to ubuntu-24.04 (#1403)",
-        "url": "https://github.com/astondg/trip-planner/commit/eef578d999415e294c28ec226417040529d3dd86",
-        "at": "2026-11-22T08:17:01Z"
-      },
-      {
         "repo": "astondg/home-dashboard",
         "label": "JotCal",
         "message": "WIP: stop Boox raw pen capture while the app is in the background, plus handoff doc",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-11-28T18:11:22.365Z"
+      "checkedAt": "2026-11-29T00:29:09.293Z"
     },
     {
       "name": "JotCal",
