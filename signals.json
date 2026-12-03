@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T06:23:56.599Z",
+  "generatedAt": "2026-12-03T12:19:16.248Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-03T00:36:07Z"
+        "pushedAt": "2026-12-03T06:23:57Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(map): a change the person did not make never moves the camera (#1414) (#1426)",
-        "url": "https://github.com/astondg/trip-planner/commit/8858dfc44541e71159aa94b5e66ddd373f8d8b34",
-        "at": "2026-12-03T05:39:58Z"
+        "message": "fix(contact-sheet): margins on every page and headings stay with their first row (#1416) (#1431)",
+        "url": "https://github.com/astondg/trip-planner/commit/8003063665545c4ede80b88df40fa7eb1f324304",
+        "at": "2026-12-03T11:45:55Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(flights): anchor the flight-number lookup on a chain start, not a connecting leg (#1427)",
-        "url": "https://github.com/astondg/trip-planner/commit/c5e08befd0d3c815869571a3f9f1f97074e9daec",
-        "at": "2026-12-03T05:22:35Z"
+        "message": "fix(pdf): contact sheet leads with local time (#1418) (#1429)",
+        "url": "https://github.com/astondg/trip-planner/commit/74787a23b8ac12df496f398e0a25220f7146f3f7",
+        "at": "2026-12-03T09:35:57Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(map): show a newly added pin with a minimum-move camera (#1411) (#1425)",
-        "url": "https://github.com/astondg/trip-planner/commit/c4b03b4ce8d0ab19016115c164bc1cf3b2b8543e",
-        "at": "2026-12-03T05:16:11Z"
+        "message": "fix(pdf): compact transport titles on the contact sheet (#1419) (#1428)",
+        "url": "https://github.com/astondg/trip-planner/commit/509832fe62fc39679998fb7fe3df7c8639070a2d",
+        "at": "2026-12-03T09:19:11Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-03T06:23:54.889Z"
+      "checkedAt": "2026-12-03T12:19:15.346Z"
     },
     {
       "name": "JotCal",
