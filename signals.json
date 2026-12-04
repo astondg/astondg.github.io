@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:17:11.238Z",
+  "generatedAt": "2026-12-04T12:14:26.876Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-04T00:38:14Z"
+        "pushedAt": "2026-12-04T06:17:12Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(contact-sheet): collapse unbooked transport legs into one line per run (#1421) (#1434)",
-        "url": "https://github.com/astondg/trip-planner/commit/093dde8babb37070ea9df90c5b582f3010604eb5",
-        "at": "2026-12-03T20:30:19Z"
+        "message": "feat(contact-sheet): show open days with their ideas (#1422) (#1436)",
+        "url": "https://github.com/astondg/trip-planner/commit/6782149bf7b1b0cde44a501abdc8ace507aee088",
+        "at": "2026-12-04T12:09:17Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(contact-sheet): label booking references, short day headings, fall back to the place name (#1420) (#1433)",
-        "url": "https://github.com/astondg/trip-planner/commit/2c764486596e5858a952505f9de59fc20bbc3d1b",
-        "at": "2026-12-03T20:29:37Z"
+        "message": "fix(growth): only record limit_reached on a real refusal (#1405) (#1435)",
+        "url": "https://github.com/astondg/trip-planner/commit/d60b62d25b02092a53104566a97f94fbb8ad6a9e",
+        "at": "2026-12-04T12:08:34Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(map): stopover journeys no longer zoom the map to the world; MCP flight edits clear a stale route (#1432)",
-        "url": "https://github.com/astondg/trip-planner/commit/ec29c83abb69c96a8806fea3452eb8dca1f1b182",
-        "at": "2026-12-03T12:20:52Z"
+        "message": "test(contact-sheet): AC4 expects the short day heading from #1420",
+        "url": "https://github.com/astondg/trip-planner/commit/b62a342205c0679ba2e47e2e254ae950b2400c80",
+        "at": "2026-12-04T06:18:21Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-04T06:17:10.087Z"
+      "checkedAt": "2026-12-04T12:14:26.004Z"
     },
     {
       "name": "JotCal",
