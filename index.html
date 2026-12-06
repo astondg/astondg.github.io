@@ -401,6 +401,118 @@
         color: var(--accent);
       }
 
+
+      /* PRODUCTS */
+      .products {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+      }
+      @media (max-width: 820px) {
+        .products {
+          grid-template-columns: 1fr;
+        }
+      }
+      .product {
+        display: flex;
+        flex-direction: column;
+        background: var(--panel);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: border-color 0.2s;
+      }
+      .product:hover {
+        border-color: var(--faint);
+      }
+      .product .shot {
+        height: 260px;
+        border-bottom: 1px solid var(--border);
+        overflow: hidden;
+        display: block;
+      }
+      .product .shot img,
+      .product .shot svg {
+        display: block;
+        width: 100%;
+        height: 100%;
+      }
+      .product .shot img {
+        object-fit: cover;
+        object-position: left top;
+      }
+      .shot-aitrips {
+        background: #100f0b;
+      }
+      .shot-jotcal {
+        background: #f7f4ec;
+      }
+      .product .pbody {
+        padding: 24px 26px 26px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+      .product .ptop {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 10px;
+      }
+      .product h3 {
+        font-size: 1.35rem;
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .product .state {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        color: var(--faint);
+      }
+      .product .state.live {
+        color: var(--accent);
+      }
+      .product p {
+        color: var(--muted);
+        font-size: 0.96rem;
+      }
+      .product p.meta {
+        color: var(--faint);
+        font-size: 14px;
+        margin-top: 14px;
+      }
+      .product .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 20px;
+        margin-top: auto;
+        padding-top: 18px;
+        font-size: 14px;
+      }
+      .product p.shipped {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        color: var(--faint);
+        margin-top: 10px;
+      }
+      .product p.shipped a:hover {
+        color: var(--accent);
+      }
+      /* smaller second tier */
+      .product.compact {
+        grid-column: span 1;
+      }
+      .product.compact .pbody {
+        padding: 22px 26px 24px;
+      }
+      .product.compact h3 {
+        font-size: 1.15rem;
+      }
+      .product.compact p {
+        font-size: 0.93rem;
+      }
+
       /* RECENT COMMITS */
       .activity {
         margin-top: 56px;
@@ -715,13 +827,33 @@
               integration designed in from the start.
             </p>
           </div>
-          <div class="rows">
-            <div class="row" data-product="aitrips.io">
-              <div class="side">
-                <h3>aitrips.io</h3>
-                <span class="state live">Live</span>
+          <div class="products">
+            <div class="product" data-product="aitrips.io">
+              <div class="shot shot-aitrips">
+                  <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A route line across four labelled stops: Shibuya, Shinjuku, Ueno, Asakusa">
+                    <defs>
+                      <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".06"/>
+                      </pattern>
+                    </defs>
+                    <rect width="600" height="260" fill="url(#grid)"/>
+                    <polyline points="110,195 230,95 340,160 480,58" fill="none" stroke="#ff8a00" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+                    <g fill="#100f0b" stroke="#ff8a00" stroke-width="4">
+                      <circle cx="110" cy="195" r="8"/><circle cx="230" cy="95" r="8"/><circle cx="340" cy="160" r="8"/><circle cx="480" cy="58" r="8"/>
+                    </g>
+                    <g fill="#a8a294" font-family="Inter, sans-serif" font-size="13" letter-spacing="1.5">
+                      <text x="110" y="226" text-anchor="middle">SHIBUYA</text>
+                      <text x="230" y="72" text-anchor="middle">SHINJUKU</text>
+                      <text x="340" y="191" text-anchor="middle">UENO</text>
+                      <text x="480" y="36" text-anchor="middle">ASAKUSA</text>
+                    </g>
+                  </svg>
               </div>
-              <div class="body">
+              <div class="pbody">
+                <div class="ptop">
+                  <h3>aitrips.io</h3>
+                  <span class="state live">Live</span>
+                </div>
                 <p>
                   A map-first trip planner built as the companion an AI
                   assistant needs. Plan by talking to Claude or ChatGPT, and the
@@ -735,24 +867,21 @@
                   collaboration
                 </p>
                 <div class="links">
-                  <a
-                    class="link"
-                    href="https://aitrips.io"
-                    target="_blank"
-                    rel="noopener"
-                    >aitrips.io →</a
-                  >
+                  <a class="link" href="https://aitrips.io" target="_blank" rel="noopener">aitrips.io →</a>
                 </div>
                 <p class="shipped" hidden></p>
               </div>
             </div>
 
-            <div class="row" data-product="JotCal">
-              <div class="side">
-                <h3>Jotcal</h3>
-                <span class="state live">Live</span>
+            <div class="product" data-product="JotCal">
+              <div class="shot shot-jotcal">
+                <img src="assets/jotcal-week.png" width="524" height="376" alt="Jotcal's week view on a tablet: a grid of days with family events, weather and a task list" loading="lazy" />
               </div>
-              <div class="body">
+              <div class="pbody">
+                <div class="ptop">
+                  <h3>Jotcal</h3>
+                  <span class="state live">Live</span>
+                </div>
                 <p>
                   A writable family calendar for the kitchen wall. Handwrite
                   "soccer Thu 5pm" onto a 13" e-ink panel and it becomes a real,
@@ -763,38 +892,20 @@
                   Native iOS &amp; Android · Handwriting recognition · E-ink
                 </p>
                 <div class="links">
-                  <a
-                    class="link"
-                    href="https://apps.apple.com/app/jotcal-calm-calendar/id6784175334"
-                    target="_blank"
-                    rel="noopener"
-                    >App Store →</a
-                  >
-                  <a
-                    class="link"
-                    href="https://play.google.com/store/apps/details?id=app.jotcal"
-                    target="_blank"
-                    rel="noopener"
-                    >Google Play →</a
-                  >
-                  <a
-                    class="link"
-                    href="https://jotcal.app"
-                    target="_blank"
-                    rel="noopener"
-                    >jotcal.app →</a
-                  >
+                  <a class="link" href="https://apps.apple.com/app/jotcal-calm-calendar/id6784175334" target="_blank" rel="noopener">App Store →</a>
+                  <a class="link" href="https://play.google.com/store/apps/details?id=app.jotcal" target="_blank" rel="noopener">Google Play →</a>
+                  <a class="link" href="https://jotcal.app" target="_blank" rel="noopener">jotcal.app →</a>
                 </div>
                 <p class="shipped" hidden></p>
               </div>
             </div>
 
-            <div class="row" data-product="TribeRide">
-              <div class="side">
-                <h3>TribeRide</h3>
-                <span class="state">In development</span>
-              </div>
-              <div class="body">
+            <div class="product compact" data-product="TribeRide">
+              <div class="pbody">
+                <div class="ptop">
+                  <h3>TribeRide</h3>
+                  <span class="state">In development</span>
+                </div>
                 <p>
                   Native iOS group ridesharing for the people you actually know
                   - families, friends, schools, work pods and small communities
@@ -808,12 +919,12 @@
               </div>
             </div>
 
-            <div class="row" data-product="Next Departure">
-              <div class="side">
-                <h3>Next Departure</h3>
-                <span class="state">Open source</span>
-              </div>
-              <div class="body">
+            <div class="product compact" data-product="Next Departure">
+              <div class="pbody">
+                <div class="ptop">
+                  <h3>Next Departure</h3>
+                  <span class="state">Open source</span>
+                </div>
                 <p>
                   Real-time public transport departure board for e-ink
                   displays. High-contrast UI tuned for Kindle, with geolocation,
@@ -824,13 +935,7 @@
                   Real-time transit data · E-ink · Extensible providers
                 </p>
                 <div class="links">
-                  <a
-                    class="link"
-                    href="https://github.com/astondg/next-departure"
-                    target="_blank"
-                    rel="noopener"
-                    >GitHub →</a
-                  >
+                  <a class="link" href="https://github.com/astondg/next-departure" target="_blank" rel="noopener">GitHub →</a>
                 </div>
                 <p class="shipped" hidden></p>
               </div>
