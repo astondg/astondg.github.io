@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:10:52.801Z",
+  "generatedAt": "2026-12-06T21:07:35.600Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-06T12:13:08Z"
+        "pushedAt": "2026-12-06T21:07:23Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(trip): insurance details on Emergency info and the contact sheet (#1437) (#1439)",
+        "url": "https://github.com/astondg/trip-planner/commit/68973ed017592eca5d9dd8d917e6518fcd7fe31b",
+        "at": "2026-12-06T20:27:44Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(contact-sheet): show open days with their ideas (#1422) (#1436)",
         "url": "https://github.com/astondg/trip-planner/commit/6782149bf7b1b0cde44a501abdc8ace507aee088",
         "at": "2026-12-04T12:09:17Z"
@@ -91,13 +98,6 @@
         "message": "fix(growth): only record limit_reached on a real refusal (#1405) (#1435)",
         "url": "https://github.com/astondg/trip-planner/commit/d60b62d25b02092a53104566a97f94fbb8ad6a9e",
         "at": "2026-12-04T12:08:34Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "test(contact-sheet): AC4 expects the short day heading from #1420",
-        "url": "https://github.com/astondg/trip-planner/commit/b62a342205c0679ba2e47e2e254ae950b2400c80",
-        "at": "2026-12-04T06:18:21Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-06T18:10:51.295Z"
+      "checkedAt": "2026-12-06T21:07:34.716Z"
     },
     {
       "name": "JotCal",
