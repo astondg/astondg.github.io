@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:20:28.134Z",
+  "generatedAt": "2026-12-09T12:17:16.804Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-09T00:26:11Z"
+        "pushedAt": "2026-12-09T06:20:29Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(flights): chain a through flight's onward leg from the next day's window (#1448) (#1467)",
-        "url": "https://github.com/astondg/trip-planner/commit/a9e243bd13cb8df7f6149d5fa9035413776b6945",
-        "at": "2026-12-09T01:41:56Z"
+        "message": "fix(mcp): trip_item_add defaults to SHORTLISTED (#1460) (#1471)",
+        "url": "https://github.com/astondg/trip-planner/commit/4692effeded1130651ef2aff30365a3eb1bdb890",
+        "at": "2026-12-09T11:51:03Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(map): a flight line must end at its destination pin (#1448) (#1466)",
-        "url": "https://github.com/astondg/trip-planner/commit/5a9bda2455f059e23a98614ebb321a0480b4da74",
-        "at": "2026-12-09T01:06:28Z"
+        "message": "fix(display): the pre-trip countdown targets the first departure (#1447) (#1469)",
+        "url": "https://github.com/astondg/trip-planner/commit/af4f05c77c27859e0cfc988997affd41a8264ced",
+        "at": "2026-12-09T09:08:47Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(display): flight card shows route, departure and arrival (#1446) (#1465)",
-        "url": "https://github.com/astondg/trip-planner/commit/c8d52a8bd39769ed0ff422aef2dc104981a7f7b4",
-        "at": "2026-12-08T21:35:55Z"
+        "message": "fix(display): item card and weather panel overlap; card and strip ignore a day change (#1449) (#1468)",
+        "url": "https://github.com/astondg/trip-planner/commit/4abe6d95c12f29075e9936acc285a3ce11578b66",
+        "at": "2026-12-09T08:05:56Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-09T06:20:26.416Z"
+      "checkedAt": "2026-12-09T12:17:15.477Z"
     },
     {
       "name": "JotCal",
