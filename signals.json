@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T12:17:16.804Z",
+  "generatedAt": "2026-12-09T18:12:46.474Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-09T06:20:29Z"
+        "pushedAt": "2026-12-09T12:17:18Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "fix(display): per-day forecast ignores ideas, own cache key (#1461) (#1470)",
+        "url": "https://github.com/astondg/trip-planner/commit/1dc4d7b5a0f6b6e9864a1e50e171dd7087369749",
+        "at": "2026-12-09T12:18:52Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(mcp): trip_item_add defaults to SHORTLISTED (#1460) (#1471)",
         "url": "https://github.com/astondg/trip-planner/commit/4692effeded1130651ef2aff30365a3eb1bdb890",
         "at": "2026-12-09T11:51:03Z"
@@ -91,13 +98,6 @@
         "message": "fix(display): the pre-trip countdown targets the first departure (#1447) (#1469)",
         "url": "https://github.com/astondg/trip-planner/commit/af4f05c77c27859e0cfc988997affd41a8264ced",
         "at": "2026-12-09T09:08:47Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(display): item card and weather panel overlap; card and strip ignore a day change (#1449) (#1468)",
-        "url": "https://github.com/astondg/trip-planner/commit/4abe6d95c12f29075e9936acc285a3ce11578b66",
-        "at": "2026-12-09T08:05:56Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-09T12:17:15.477Z"
+      "checkedAt": "2026-12-09T18:12:44.416Z"
     },
     {
       "name": "JotCal",
