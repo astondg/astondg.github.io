@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:20:43.025Z",
+  "generatedAt": "2026-12-11T12:16:39.972Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-11T00:29:37Z"
+        "pushedAt": "2026-12-11T06:20:44Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(trip): hide the Confirmed status until it has behaviour (#1438) (#1478)",
-        "url": "https://github.com/astondg/trip-planner/commit/c9b4111e50820eae9f40913b9fbf81d8f36cf539",
-        "at": "2026-12-10T23:11:03Z"
+        "message": "test(e2e): fix three order-dependent flakes, split @display into sub-areas (#1492)",
+        "url": "https://github.com/astondg/trip-planner/commit/c30be6be121032427bb087e8799689bda91e2257",
+        "at": "2026-12-11T12:03:17Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(map): only prompt for routes that moved, make Both legible (#1480)",
-        "url": "https://github.com/astondg/trip-planner/commit/90ef794f20dc4cdbfd58be6862e42f5cd540abe7",
-        "at": "2026-12-10T23:10:43Z"
+        "message": "fix(mobile): stop iOS pinch and focus zoom on locked pages (#1481) (#1487)",
+        "url": "https://github.com/astondg/trip-planner/commit/77f18195497978e2347bc5b7b0eb7ba08ba6336e",
+        "at": "2026-12-11T11:36:19Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(display): light weather panel, gallery grid, polaroid place (#1452) (#1472)",
-        "url": "https://github.com/astondg/trip-planner/commit/a598b845e0916c0b5157caee5ca17c38e9b5e69d",
-        "at": "2026-12-10T19:48:13Z"
+        "message": "fix(display): readable labels, routes and cluster counts in e-ink mode (#1491)",
+        "url": "https://github.com/astondg/trip-planner/commit/ea47c991127df46989f932ed199f2fe6c0495a1d",
+        "at": "2026-12-11T11:08:41Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-11T06:20:41.828Z"
+      "checkedAt": "2026-12-11T12:16:38.944Z"
     },
     {
       "name": "JotCal",
