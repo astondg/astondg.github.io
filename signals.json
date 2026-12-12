@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T00:29:45.274Z",
+  "generatedAt": "2026-12-12T06:18:34.142Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-11T18:13:52Z"
+        "pushedAt": "2026-12-12T00:29:46Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "test(e2e): fix three order-dependent flakes, split @display into sub-areas (#1492)",
-        "url": "https://github.com/astondg/trip-planner/commit/c30be6be121032427bb087e8799689bda91e2257",
-        "at": "2026-12-11T12:03:17Z"
+        "message": "feat(display): all-days overview chip and touch-friendly day stepper (#1494)",
+        "url": "https://github.com/astondg/trip-planner/commit/59cf22da0ff37e2114ad0ea661a13d17092f5aea",
+        "at": "2026-12-12T05:37:15Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(mobile): stop iOS pinch and focus zoom on locked pages (#1481) (#1487)",
-        "url": "https://github.com/astondg/trip-planner/commit/77f18195497978e2347bc5b7b0eb7ba08ba6336e",
-        "at": "2026-12-11T11:36:19Z"
+        "message": "fix(db): bound query timeouts so a stalled query fails fast (#1482) (#1488)",
+        "url": "https://github.com/astondg/trip-planner/commit/915badb86f67f5219d71ea5de7ff01d1e9b59eaf",
+        "at": "2026-12-12T02:44:26Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(display): readable labels, routes and cluster counts in e-ink mode (#1491)",
-        "url": "https://github.com/astondg/trip-planner/commit/ea47c991127df46989f932ed199f2fe6c0495a1d",
-        "at": "2026-12-11T11:08:41Z"
+        "message": "test(e2e): split @trips and @map into sub-areas (stacked on #1492) (#1493)",
+        "url": "https://github.com/astondg/trip-planner/commit/2afcdd8449e0e6984f1a40c8434bbadf031a9d8c",
+        "at": "2026-12-12T01:40:54Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-12T00:29:43.932Z"
+      "checkedAt": "2026-12-12T06:18:32.891Z"
     },
     {
       "name": "JotCal",
