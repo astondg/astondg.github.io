@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:18:34.142Z",
+  "generatedAt": "2026-12-12T12:15:15.151Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-12T00:29:46Z"
+        "pushedAt": "2026-12-12T06:18:35Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "fix(auth): send a failed social callback back to the sign-in page (#1495)",
+        "url": "https://github.com/astondg/trip-planner/commit/02b39986066f18e7c6bf9f5bc5af7bdf5af8b7d9",
+        "at": "2026-12-12T08:58:22Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(display): all-days overview chip and touch-friendly day stepper (#1494)",
         "url": "https://github.com/astondg/trip-planner/commit/59cf22da0ff37e2114ad0ea661a13d17092f5aea",
         "at": "2026-12-12T05:37:15Z"
@@ -91,13 +98,6 @@
         "message": "fix(db): bound query timeouts so a stalled query fails fast (#1482) (#1488)",
         "url": "https://github.com/astondg/trip-planner/commit/915badb86f67f5219d71ea5de7ff01d1e9b59eaf",
         "at": "2026-12-12T02:44:26Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "test(e2e): split @trips and @map into sub-areas (stacked on #1492) (#1493)",
-        "url": "https://github.com/astondg/trip-planner/commit/2afcdd8449e0e6984f1a40c8434bbadf031a9d8c",
-        "at": "2026-12-12T01:40:54Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-12T06:18:32.891Z"
+      "checkedAt": "2026-12-12T12:15:14.153Z"
     },
     {
       "name": "JotCal",
