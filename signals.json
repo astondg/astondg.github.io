@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:33:08.498Z",
+  "generatedAt": "2026-12-14T06:28:13.090Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-13T18:13:02Z"
+        "pushedAt": "2026-12-14T00:33:09Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,20 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(display): collapse the pre-trip countdown card on desktop (#1252) (#1500)",
+        "url": "https://github.com/astondg/trip-planner/commit/44076a303b577d933c03b7b8296d131eb8d72204",
+        "at": "2026-12-14T02:52:06Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "fix(collab): guard the poller, add client Sentry network tags (#1498)",
+        "url": "https://github.com/astondg/trip-planner/commit/21670835a4049e23f6567906f827a56ce8914871",
+        "at": "2026-12-14T01:53:21Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(ai): guard createItem and drop malformed suggest_item cards (#1496) (#1499)",
         "url": "https://github.com/astondg/trip-planner/commit/922454a4f5e48e8d34b46b84537475897947a8b1",
         "at": "2026-12-13T22:43:00Z"
@@ -105,20 +119,6 @@
         "message": "Notes panel: empty Sheet carries no write caption, as on Android (jotcal#80)",
         "url": "https://github.com/astondg/apple-grove/commit/c4727bd628ee03499267d8b8780be9fa8b3e34c8",
         "at": "2026-12-13T11:37:48Z"
-      },
-      {
-        "repo": "astondg/home-dashboard",
-        "label": "JotCal",
-        "message": "Notes panel: delete moves into Edit mode, no date line, smaller tabs, no hairline or ruled lines, labelled Clear (jotcal",
-        "url": "https://github.com/astondg/home-dashboard/commit/0b168bf6d9475bddb89b2bc9a5d2d02235b7f813",
-        "at": "2026-12-13T11:30:20Z"
-      },
-      {
-        "repo": "astondg/apple-grove",
-        "label": "TribeRide",
-        "message": "Notes panel: typed-note editor drops the grey system fill (jotcal#80)",
-        "url": "https://github.com/astondg/apple-grove/commit/d55795530b24088b15ae6b6afc19a1a8c2fc6b2f",
-        "at": "2026-12-13T11:30:20Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-14T00:33:07.181Z"
+      "checkedAt": "2026-12-14T06:28:11.887Z"
     },
     {
       "name": "JotCal",
