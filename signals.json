@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:13:01.772Z",
+  "generatedAt": "2026-12-14T00:33:08.498Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-13T12:15:23Z"
+        "pushedAt": "2026-12-13T18:13:02Z"
       },
       {
         "name": "next-departure",
@@ -81,44 +81,44 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(auth): send a failed social callback back to the sign-in page (#1495)",
-        "url": "https://github.com/astondg/trip-planner/commit/02b39986066f18e7c6bf9f5bc5af7bdf5af8b7d9",
-        "at": "2026-12-12T08:58:22Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(display): all-days overview chip and touch-friendly day stepper (#1494)",
-        "url": "https://github.com/astondg/trip-planner/commit/59cf22da0ff37e2114ad0ea661a13d17092f5aea",
-        "at": "2026-12-12T05:37:15Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(db): bound query timeouts so a stalled query fails fast (#1482) (#1488)",
-        "url": "https://github.com/astondg/trip-planner/commit/915badb86f67f5219d71ea5de7ff01d1e9b59eaf",
-        "at": "2026-12-12T02:44:26Z"
+        "message": "fix(ai): guard createItem and drop malformed suggest_item cards (#1496) (#1499)",
+        "url": "https://github.com/astondg/trip-planner/commit/922454a4f5e48e8d34b46b84537475897947a8b1",
+        "at": "2026-12-13T22:43:00Z"
       },
       {
         "repo": "astondg/home-dashboard",
         "label": "JotCal",
-        "message": "1.4.10 changelogs: match canon (no trailing newline)",
-        "url": "https://github.com/astondg/home-dashboard/commit/ace54f34c3a98ba8b500068a41ce062c7351c7c0",
-        "at": "2026-11-24T11:45:35Z"
+        "message": "Notes panel: sheet rows lose the outline, empty ones are labelled Sheet (jotcal#80)",
+        "url": "https://github.com/astondg/home-dashboard/commit/f63bb716ce70174a9f6b5e6a1360409739fda332",
+        "at": "2026-12-13T11:56:19Z"
+      },
+      {
+        "repo": "astondg/apple-grove",
+        "label": "TribeRide",
+        "message": "Notes panel: an empty sheet row is labelled Sheet, with or without ink data; test seeds can stage ink notes (jotcal#80)",
+        "url": "https://github.com/astondg/apple-grove/commit/f9d5008ca816b749cb3b1ff9070979d6b29f0d46",
+        "at": "2026-12-13T11:56:19Z"
+      },
+      {
+        "repo": "astondg/apple-grove",
+        "label": "TribeRide",
+        "message": "Notes panel: empty Sheet carries no write caption, as on Android (jotcal#80)",
+        "url": "https://github.com/astondg/apple-grove/commit/c4727bd628ee03499267d8b8780be9fa8b3e34c8",
+        "at": "2026-12-13T11:37:48Z"
       },
       {
         "repo": "astondg/home-dashboard",
         "label": "JotCal",
-        "message": "Android 1.4.10 (versionCode 33): version bump and changelogs",
-        "url": "https://github.com/astondg/home-dashboard/commit/be56b9c28a1860226aba63d6a097f7b2e7a235a1",
-        "at": "2026-11-23T20:54:13Z"
+        "message": "Notes panel: delete moves into Edit mode, no date line, smaller tabs, no hairline or ruled lines, labelled Clear (jotcal",
+        "url": "https://github.com/astondg/home-dashboard/commit/0b168bf6d9475bddb89b2bc9a5d2d02235b7f813",
+        "at": "2026-12-13T11:30:20Z"
       },
       {
-        "repo": "astondg/home-dashboard",
-        "label": "JotCal",
-        "message": "WIP: stop Boox raw pen capture while the app is in the background, plus handoff doc",
-        "url": "https://github.com/astondg/home-dashboard/commit/5da1ae6c36aeb80b608c5f57b2b773b0db834910",
-        "at": "2026-11-15T02:30:35Z"
+        "repo": "astondg/apple-grove",
+        "label": "TribeRide",
+        "message": "Notes panel: typed-note editor drops the grey system fill (jotcal#80)",
+        "url": "https://github.com/astondg/apple-grove/commit/d55795530b24088b15ae6b6afc19a1a8c2fc6b2f",
+        "at": "2026-12-13T11:30:20Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-13T18:13:00.780Z"
+      "checkedAt": "2026-12-14T00:33:07.181Z"
     },
     {
       "name": "JotCal",
