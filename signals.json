@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T12:18:01.249Z",
+  "generatedAt": "2026-12-14T18:12:56.649Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-14T06:28:14Z"
+        "pushedAt": "2026-12-14T12:18:02Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "fix(security): encrypt database backups before upload (#1504) (#1526)",
+        "url": "https://github.com/astondg/trip-planner/commit/eb584eaf6d3f03aa4b33af09344bcc9a4c8f579f",
+        "at": "2026-12-14T13:05:35Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "chore(deps): upgrade Next.js to 16.5.1 and keep deferred deletes alive across navigation (#1503) (#1525)",
+        "url": "https://github.com/astondg/trip-planner/commit/4c54edd10634fa6c6c2a4fed881ec158ec4f4380",
+        "at": "2026-12-14T13:05:17Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(display): keep the pre-trip countdown legible when collapsed (#1252) (#1502)",
         "url": "https://github.com/astondg/trip-planner/commit/038ff2739eb822aad5e8102bd3dd47871bab0dbe",
         "at": "2026-12-14T07:35:52Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(display): collapse the pre-trip countdown card on desktop (#1252) (#1500)",
-        "url": "https://github.com/astondg/trip-planner/commit/44076a303b577d933c03b7b8296d131eb8d72204",
-        "at": "2026-12-14T02:52:06Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(collab): guard the poller, add client Sentry network tags (#1498)",
-        "url": "https://github.com/astondg/trip-planner/commit/21670835a4049e23f6567906f827a56ce8914871",
-        "at": "2026-12-14T01:53:21Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-14T12:18:00.154Z"
+      "checkedAt": "2026-12-14T18:12:55.587Z"
     },
     {
       "name": "JotCal",
