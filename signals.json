@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T00:30:06.855Z",
+  "generatedAt": "2026-12-15T06:20:58.428Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-14T18:12:57Z"
+        "pushedAt": "2026-12-15T00:30:08Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "fix: London walkthrough fixes (day order, day camera, recap, catch-up for viewers) (#1555)",
+        "url": "https://github.com/astondg/trip-planner/commit/3754b3623965cd073d764cb0d33b1487e41ee635",
+        "at": "2026-12-15T05:53:03Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(display): the live camera follows the traveller (#1501)",
+        "url": "https://github.com/astondg/trip-planner/commit/7c61e18981c24665a7c2f19f6b4d1eb4a07fb956",
+        "at": "2026-12-15T01:02:02Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(backup): accept post-quantum age keys and install age 1.3.2 on the runner (#1554)",
         "url": "https://github.com/astondg/trip-planner/commit/e4f02d98d8694b1b48e18dee944cbe28aae649c0",
         "at": "2026-12-14T23:32:22Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(deps): patch the critical and high npm advisories and clear the Dependabot queue (#1515) (#1547)",
-        "url": "https://github.com/astondg/trip-planner/commit/29bfa48a061e56de7d783f2a84fd0c534f034707",
-        "at": "2026-12-14T22:16:20Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "chore(security): add Dependabot, an npm audit gate and gitleaks (#1505) (#1527)",
-        "url": "https://github.com/astondg/trip-planner/commit/b43f9371e33db32d81a46ec0b5b01d2a34b3cddb",
-        "at": "2026-12-14T21:15:23Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-15T00:30:05.483Z"
+      "checkedAt": "2026-12-15T06:20:57.270Z"
     },
     {
       "name": "JotCal",
