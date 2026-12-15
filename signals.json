@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T06:20:58.428Z",
+  "generatedAt": "2026-12-15T12:17:11.319Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-15T00:30:08Z"
+        "pushedAt": "2026-12-15T06:20:59Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix: London walkthrough fixes (day order, day camera, recap, catch-up for viewers) (#1555)",
-        "url": "https://github.com/astondg/trip-planner/commit/3754b3623965cd073d764cb0d33b1487e41ee635",
-        "at": "2026-12-15T05:53:03Z"
+        "message": "fix(map): accepting an offered route updates the map without a reload (#1557)",
+        "url": "https://github.com/astondg/trip-planner/commit/f5c1d513c5144635d0baa7d3dcd4de175acfe4ca",
+        "at": "2026-12-15T11:58:48Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(display): the live camera follows the traveller (#1501)",
-        "url": "https://github.com/astondg/trip-planner/commit/7c61e18981c24665a7c2f19f6b4d1eb4a07fb956",
-        "at": "2026-12-15T01:02:02Z"
+        "message": "chore(deps): stop Dependabot opening major GitHub Actions bumps (#1556)",
+        "url": "https://github.com/astondg/trip-planner/commit/b2f632ff2f82e5846b86543eff398e949524d6d5",
+        "at": "2026-12-15T10:13:31Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(backup): accept post-quantum age keys and install age 1.3.2 on the runner (#1554)",
-        "url": "https://github.com/astondg/trip-planner/commit/e4f02d98d8694b1b48e18dee944cbe28aae649c0",
-        "at": "2026-12-14T23:32:22Z"
+        "message": "chore(deps): bump the minor-and-patch group across 1 directory with 3 updates (#1553)",
+        "url": "https://github.com/astondg/trip-planner/commit/10c2dafbb7ec569f99c318228ee20826febcd6c5",
+        "at": "2026-12-15T06:23:41Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-15T06:20:57.270Z"
+      "checkedAt": "2026-12-15T12:17:10.008Z"
     },
     {
       "name": "JotCal",
