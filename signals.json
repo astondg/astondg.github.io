@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:15:15.607Z",
+  "generatedAt": "2026-12-16T12:12:29.737Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-16T00:26:07Z"
+        "pushedAt": "2026-12-16T06:15:16Z"
       },
       {
         "name": "next-departure",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-16T06:15:14.254Z"
+      "checkedAt": "2026-12-16T12:12:28.257Z"
     },
     {
       "name": "JotCal",
