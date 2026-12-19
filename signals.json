@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T12:11:22.307Z",
+  "generatedAt": "2026-12-19T18:09:16.610Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-19T06:13:28Z"
+        "pushedAt": "2026-12-19T12:11:23Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "test(e2e): wait for the map to load before measuring or panning it (#1564)",
+        "url": "https://github.com/astondg/trip-planner/commit/a9103edad7862f6c807ba4f1204b1a52b8bcd1c8",
+        "at": "2026-12-19T17:12:00Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(display): recap drops tasks, keeps untimed stops, waits for photos (#1562)",
         "url": "https://github.com/astondg/trip-planner/commit/7532feafaaebeabda86d40d3b1e1ac04e8fe4fa0",
         "at": "2026-12-18T18:01:44Z"
@@ -91,13 +98,6 @@
         "message": "fix(routes): space pre-trip route re-checks 48h apart, show the flight cap as a notice (#1561)",
         "url": "https://github.com/astondg/trip-planner/commit/8e8b872eb6573e008001b8c1eb3afbee1ff4ea4e",
         "at": "2026-12-16T04:21:44Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(pdf): emergency info beside emergency contacts on the contact sheet cover (#1560)",
-        "url": "https://github.com/astondg/trip-planner/commit/3a4be058b13e7a12bf237ac7ead9ce8a974e6fc6",
-        "at": "2026-12-15T22:16:26Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-19T12:11:21.080Z"
+      "checkedAt": "2026-12-19T18:09:15.477Z"
     },
     {
       "name": "JotCal",
