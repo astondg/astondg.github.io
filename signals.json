@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T06:16:04.824Z",
+  "generatedAt": "2026-12-22T12:12:27.920Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-22T00:23:30Z"
+        "pushedAt": "2026-12-22T06:16:06Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(display): play real hourly weather through the recap (#1568)",
+        "url": "https://github.com/astondg/trip-planner/commit/a9649a310274a05680c4060ad2a1a7c6a3cc8fc4",
+        "at": "2026-12-22T07:04:58Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(media): add several photos at once, and add photos from the Now view (#1566)",
         "url": "https://github.com/astondg/trip-planner/commit/0be693e24687c89c6034813abe504be1792e445b",
         "at": "2026-12-19T20:06:55Z"
@@ -91,13 +98,6 @@
         "message": "test(e2e): wait for the map to load before measuring or panning it (#1564)",
         "url": "https://github.com/astondg/trip-planner/commit/a9103edad7862f6c807ba4f1204b1a52b8bcd1c8",
         "at": "2026-12-19T17:12:00Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(display): recap drops tasks, keeps untimed stops, waits for photos (#1562)",
-        "url": "https://github.com/astondg/trip-planner/commit/7532feafaaebeabda86d40d3b1e1ac04e8fe4fa0",
-        "at": "2026-12-18T18:01:44Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-22T06:16:04.316Z"
+      "checkedAt": "2026-12-22T12:12:26.874Z"
     },
     {
       "name": "JotCal",
