@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T06:15:39.452Z",
+  "generatedAt": "2026-12-25T12:12:17.747Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-25T00:23:45Z"
+        "pushedAt": "2026-12-25T06:15:40Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "chore: remove the temporary Neon wake logging (#1573)",
+        "url": "https://github.com/astondg/trip-planner/commit/e2c24275e6926b32f07672479fd50b8bbf2549c8",
+        "at": "2026-12-25T11:46:05Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(mobile): stop the header and tabs cropping views on notched iPhones (#1572)",
         "url": "https://github.com/astondg/trip-planner/commit/ac600b351bdbaab6f74f54af73f9b2b58de1953c",
         "at": "2026-12-24T16:58:02Z"
@@ -91,13 +98,6 @@
         "message": "fix(mcp): cache OAuth token lookups, rate-limit client registration (#1570)",
         "url": "https://github.com/astondg/trip-planner/commit/4eee6cfc4c64d7300e0a83062accc442e8635f55",
         "at": "2026-12-23T17:25:23Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "Faster launch, one Today view with directions, and saved-copy-first loading (#1571)",
-        "url": "https://github.com/astondg/trip-planner/commit/81f08631cba3c87e5686b924951ee6c8812bf5dc",
-        "at": "2026-12-23T15:28:40Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-25T06:15:38.520Z"
+      "checkedAt": "2026-12-25T12:12:17.212Z"
     },
     {
       "name": "JotCal",
