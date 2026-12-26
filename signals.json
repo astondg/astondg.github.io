@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T12:11:52.319Z",
+  "generatedAt": "2026-12-26T18:09:49.484Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-26T06:14:07Z"
+        "pushedAt": "2026-12-26T12:11:53Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(ios): location recorder, open the current trip at launch, frame the map on the trip (#1581)",
+        "url": "https://github.com/astondg/trip-planner/commit/9afb8fbc2af932dfde4cd6772245327739ae2a89",
+        "at": "2026-12-26T17:19:05Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(ios): iPhone and iPad app foundation, with token sign-in and trip reads (#1580)",
+        "url": "https://github.com/astondg/trip-planner/commit/4566f905361cb03e69c4a39a528e95066c0e00fc",
+        "at": "2026-12-26T16:30:31Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(display): offer first-time visitors the trip so far (#1578)",
         "url": "https://github.com/astondg/trip-planner/commit/39b2e337a2ca0b9e1e73c82af56d47daea3a36cd",
         "at": "2026-12-25T19:01:21Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(display): offer the catch-up on public links (#1577)",
-        "url": "https://github.com/astondg/trip-planner/commit/c943c4e6ceb3202a01ecda548a8a973a56df4d6e",
-        "at": "2026-12-25T17:56:09Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "test(map): keep both pins on screen in the emphasis switch test (#1576)",
-        "url": "https://github.com/astondg/trip-planner/commit/a31c3317dfe5c0f7ec5ab5c74f2442254344d16d",
-        "at": "2026-12-25T15:59:40Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-26T12:11:51.123Z"
+      "checkedAt": "2026-12-26T18:09:49.158Z"
     },
     {
       "name": "JotCal",
