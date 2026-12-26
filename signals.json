@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:10:29.394Z",
+  "generatedAt": "2026-12-26T00:22:59.127Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-25T12:12:18Z"
+        "pushedAt": "2026-12-25T18:10:30Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(display): offer first-time visitors the trip so far (#1578)",
+        "url": "https://github.com/astondg/trip-planner/commit/39b2e337a2ca0b9e1e73c82af56d47daea3a36cd",
+        "at": "2026-12-25T19:01:21Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(display): offer the catch-up on public links (#1577)",
         "url": "https://github.com/astondg/trip-planner/commit/c943c4e6ceb3202a01ecda548a8a973a56df4d6e",
         "at": "2026-12-25T17:56:09Z"
@@ -112,13 +119,6 @@
         "message": "1.4.9: iPhone no longer mentions Calendar week in the week-start row (D-156); release notes",
         "url": "https://github.com/astondg/apple-grove/commit/d060f2debeec20fec8a2173f94f32b0e0f1bff02",
         "at": "2026-12-25T15:54:42Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(security): hash share link tokens and keep an encrypted copy (#1509, release 1) (#1575)",
-        "url": "https://github.com/astondg/trip-planner/commit/50b73340597279aa3709471a1d04ad69c9d81931",
-        "at": "2026-12-25T15:01:35Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-25T18:10:28.615Z"
+      "checkedAt": "2026-12-26T00:22:58.696Z"
     },
     {
       "name": "JotCal",
