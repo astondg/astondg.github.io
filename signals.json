@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T06:14:01.925Z",
+  "generatedAt": "2026-12-27T12:11:53.223Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-27T00:25:50Z"
+        "pushedAt": "2026-12-27T06:14:02Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "test(e2e): block the service worker outside the offline project (#1591)",
+        "url": "https://github.com/astondg/trip-planner/commit/ddf0d70785ecf469493c96cccfe25f8561ef8db8",
+        "at": "2026-12-27T12:03:00Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "fix(infra): keep background writes alive after the response (#1579) (#1589)",
         "url": "https://github.com/astondg/trip-planner/commit/dad50b7d4bd6d6e213f78efc984063804f4e3721",
         "at": "2026-12-26T22:47:40Z"
@@ -91,13 +98,6 @@
         "message": "fix(auth): send OAuth callbacks once behind the service worker (#1588)",
         "url": "https://github.com/astondg/trip-planner/commit/3b024bfa2b8644a5d1b7cf8341ed758f9ace3f65",
         "at": "2026-12-26T22:11:33Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(ios): prepare the TestFlight build (#1587)",
-        "url": "https://github.com/astondg/trip-planner/commit/791ef1c99bddfcaf68fe343fbd3ab0970efaa521",
-        "at": "2026-12-26T21:57:47Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-27T06:14:00.665Z"
+      "checkedAt": "2026-12-27T12:11:53.190Z"
     },
     {
       "name": "JotCal",
