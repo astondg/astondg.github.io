@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T18:09:49.484Z",
+  "generatedAt": "2026-12-27T00:25:49.580Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-26T12:11:53Z"
+        "pushedAt": "2026-12-26T18:09:50Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(ios): location recorder, open the current trip at launch, frame the map on the trip (#1581)",
-        "url": "https://github.com/astondg/trip-planner/commit/9afb8fbc2af932dfde4cd6772245327739ae2a89",
-        "at": "2026-12-26T17:19:05Z"
+        "message": "fix(infra): keep background writes alive after the response (#1579) (#1589)",
+        "url": "https://github.com/astondg/trip-planner/commit/dad50b7d4bd6d6e213f78efc984063804f4e3721",
+        "at": "2026-12-26T22:47:40Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(ios): iPhone and iPad app foundation, with token sign-in and trip reads (#1580)",
-        "url": "https://github.com/astondg/trip-planner/commit/4566f905361cb03e69c4a39a528e95066c0e00fc",
-        "at": "2026-12-26T16:30:31Z"
+        "message": "fix(auth): send OAuth callbacks once behind the service worker (#1588)",
+        "url": "https://github.com/astondg/trip-planner/commit/3b024bfa2b8644a5d1b7cf8341ed758f9ace3f65",
+        "at": "2026-12-26T22:11:33Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(display): offer first-time visitors the trip so far (#1578)",
-        "url": "https://github.com/astondg/trip-planner/commit/39b2e337a2ca0b9e1e73c82af56d47daea3a36cd",
-        "at": "2026-12-25T19:01:21Z"
+        "message": "feat(ios): prepare the TestFlight build (#1587)",
+        "url": "https://github.com/astondg/trip-planner/commit/791ef1c99bddfcaf68fe343fbd3ab0970efaa521",
+        "at": "2026-12-26T21:57:47Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-26T18:09:49.158Z"
+      "checkedAt": "2026-12-27T00:25:48.471Z"
     },
     {
       "name": "JotCal",
