@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T12:11:53.223Z",
+  "generatedAt": "2026-12-27T18:09:51.544Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-27T06:14:02Z"
+        "pushedAt": "2026-12-27T12:11:54Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "test(e2e): block the service worker outside the offline project (#1591)",
-        "url": "https://github.com/astondg/trip-planner/commit/ddf0d70785ecf469493c96cccfe25f8561ef8db8",
-        "at": "2026-12-27T12:03:00Z"
+        "message": "feat(checkins): count a check-in for the day it is on the trip (#1595)",
+        "url": "https://github.com/astondg/trip-planner/commit/a9b9443e28ac4b62520b4380c96cceb8cf37ee32",
+        "at": "2026-12-27T18:09:44Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(infra): keep background writes alive after the response (#1579) (#1589)",
-        "url": "https://github.com/astondg/trip-planner/commit/dad50b7d4bd6d6e213f78efc984063804f4e3721",
-        "at": "2026-12-26T22:47:40Z"
+        "message": "docs(ios): hand-off for trip-local check-ins (#1594)",
+        "url": "https://github.com/astondg/trip-planner/commit/ca746a53dae5af023868bac7781cab9a14e5100d",
+        "at": "2026-12-27T16:19:22Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(auth): send OAuth callbacks once behind the service worker (#1588)",
-        "url": "https://github.com/astondg/trip-planner/commit/3b024bfa2b8644a5d1b7cf8341ed758f9ace3f65",
-        "at": "2026-12-26T22:11:33Z"
+        "message": "fix(ios): send a photo again when the connection was dropped (#1593)",
+        "url": "https://github.com/astondg/trip-planner/commit/a6910c03dcf7006e359b117843253ea149ef6ecd",
+        "at": "2026-12-27T15:45:14Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-27T12:11:53.190Z"
+      "checkedAt": "2026-12-27T18:09:50.881Z"
     },
     {
       "name": "JotCal",
