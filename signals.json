@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T06:16:08.392Z",
+  "generatedAt": "2026-12-29T12:12:49.354Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-29T00:27:49Z"
+        "pushedAt": "2026-12-29T06:16:09Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(feedback): hold the survey back, follow-up note, email (#1617)",
-        "url": "https://github.com/astondg/trip-planner/commit/93d32a82be4414f79baf305eb46e06ef9614ebde",
-        "at": "2026-12-28T20:35:10Z"
+        "message": "feat(trips): keep the destination and dates someone typed when they move between trip forms (#1608) (#1620)",
+        "url": "https://github.com/astondg/trip-planner/commit/e1edf86855b6f2ec7ef0b55f44faca33bcb775f2",
+        "at": "2026-12-29T09:49:31Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(ios): add items and change their place, offline too (#1616)",
-        "url": "https://github.com/astondg/trip-planner/commit/2b9ece20e2b29d87194aae33c95792046ee3466d",
-        "at": "2026-12-28T20:34:04Z"
+        "message": "feat(trip): say a plan is not saved, and let Discard be undone (#1604) (#1619)",
+        "url": "https://github.com/astondg/trip-planner/commit/f634a396a5069251c0a1cb656f2b6860ccd3df05",
+        "at": "2026-12-29T08:19:42Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(api): place search for the app (#1615)",
-        "url": "https://github.com/astondg/trip-planner/commit/bf0ab32814f1d2a49f36150de76ec92c56211131",
-        "at": "2026-12-28T20:33:47Z"
+        "message": "fix(mobile): open an empty or unsaved-plan trip on the itinerary (#1618)",
+        "url": "https://github.com/astondg/trip-planner/commit/3b637f77def767e0928f6fa9e8437498b4d62a05",
+        "at": "2026-12-29T08:14:06Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-29T06:16:07.398Z"
+      "checkedAt": "2026-12-29T12:12:48.057Z"
     },
     {
       "name": "JotCal",
