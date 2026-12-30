@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:12:30.579Z",
+  "generatedAt": "2026-12-30T18:10:30.849Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-30T06:15:35Z"
+        "pushedAt": "2026-12-30T12:12:31Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "fix: show dragged itinerary cards, API key errors and moving clocks, and make E2E runs trustworthy (#1636)",
+        "url": "https://github.com/astondg/trip-planner/commit/f4c3f76dd297a72adae5935bb69d68e0dce4ac00",
+        "at": "2026-12-30T15:08:23Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(billing): Trip Pass credit for 30 days, Trip Review merged into Suggestions, and a narrower trip-limit exemption (#",
+        "url": "https://github.com/astondg/trip-planner/commit/f3de0e5a90a0459b4ecd7ce87548aa74064c37fe",
+        "at": "2026-12-30T12:44:49Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(trip): see every day of a trip at once in a new Overview (#645) (#1635)",
         "url": "https://github.com/astondg/trip-planner/commit/64b6c43e873cd55e0d8d54f09f28362b7f8e4a1f",
         "at": "2026-12-30T10:43:21Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(display): show the description and a photo on the selected stop's card (#1251) (#1633)",
-        "url": "https://github.com/astondg/trip-planner/commit/a97d3c4d8f20f15013b34f5110e2380a0afa53bd",
-        "at": "2026-12-30T09:24:08Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(email): make welcome sends safe to retry, and let an admin fix a stuck one (#1456, #1457) (#1627)",
-        "url": "https://github.com/astondg/trip-planner/commit/579642190332a2479130ff166d18f1b28eb01a4b",
-        "at": "2026-12-30T09:21:09Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-30T12:12:29.809Z"
+      "checkedAt": "2026-12-30T18:10:29.961Z"
     },
     {
       "name": "JotCal",
