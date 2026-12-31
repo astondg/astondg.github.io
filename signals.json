@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T06:15:42.716Z",
+  "generatedAt": "2026-12-31T12:12:42.541Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-31T00:23:30Z"
+        "pushedAt": "2026-12-31T06:15:43Z"
       },
       {
         "name": "next-departure",
@@ -79,18 +79,32 @@
     ],
     "recent": [
       {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(onboarding): add a found place in one step, and start each screen from what people told us (#1644)",
+        "url": "https://github.com/astondg/trip-planner/commit/5b002c8af954dc519f5d79cb14c44deb96ba74d4",
+        "at": "2026-12-31T09:39:45Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(onboarding): start on a real map that flies to the chosen destination (#1643)",
+        "url": "https://github.com/astondg/trip-planner/commit/8b41b1b5a8c87248413bc3e67526e79e80e8f45e",
+        "at": "2026-12-31T09:21:37Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
+        "message": "feat(mobile): open a trip on its map on phones, with sharing and planning in reach (#1641)",
+        "url": "https://github.com/astondg/trip-planner/commit/236e4d6e7544e3d7064d3add2a88a97fe9eed1d8",
+        "at": "2026-12-31T08:01:48Z"
+      },
+      {
         "repo": "astondg/home-dashboard",
         "label": "JotCal",
         "message": "Tests: every test that writes waits for the ink to settle; note the API 36 emulator's needs",
         "url": "https://github.com/astondg/home-dashboard/commit/0f3ecece1454e811461ef216fc6ce1c32e77b9a2",
         "at": "2026-12-31T00:30:24Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix(search): make HERE answer destination searches for new trips (#1639)",
-        "url": "https://github.com/astondg/trip-planner/commit/48d5634f9a85b02b5c4581594d456aea5d810650",
-        "at": "2026-12-30T23:58:47Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -105,20 +119,6 @@
         "message": "1.4.13 release notes: the all-day label crash",
         "url": "https://github.com/astondg/home-dashboard/commit/1a14c5faac987b608ddacf5fc5aa463e405b3ea8",
         "at": "2026-12-30T23:33:57Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(admin): report provider budgets and map tiles over the admin MCP (#1638)",
-        "url": "https://github.com/astondg/trip-planner/commit/d371fee864768abdb401aabaa7a5ecd8067a8357",
-        "at": "2026-12-30T23:02:29Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "fix: show dragged itinerary cards, API key errors and moving clocks, and make E2E runs trustworthy (#1636)",
-        "url": "https://github.com/astondg/trip-planner/commit/f4c3f76dd297a72adae5935bb69d68e0dce4ac00",
-        "at": "2026-12-30T15:08:23Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-31T06:15:42.038Z"
+      "checkedAt": "2026-12-31T12:12:41.303Z"
     },
     {
       "name": "JotCal",
