@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:23:29.462Z",
+  "generatedAt": "2026-12-31T06:15:42.716Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-30T18:10:32Z"
+        "pushedAt": "2026-12-31T00:23:30Z"
       },
       {
         "name": "next-departure",
@@ -79,11 +79,32 @@
     ],
     "recent": [
       {
+        "repo": "astondg/home-dashboard",
+        "label": "JotCal",
+        "message": "Tests: every test that writes waits for the ink to settle; note the API 36 emulator's needs",
+        "url": "https://github.com/astondg/home-dashboard/commit/0f3ecece1454e811461ef216fc6ce1c32e77b9a2",
+        "at": "2026-12-31T00:30:24Z"
+      },
+      {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
         "message": "fix(search): make HERE answer destination searches for new trips (#1639)",
         "url": "https://github.com/astondg/trip-planner/commit/48d5634f9a85b02b5c4581594d456aea5d810650",
         "at": "2026-12-30T23:58:47Z"
+      },
+      {
+        "repo": "astondg/home-dashboard",
+        "label": "JotCal",
+        "message": "All-day labels: a just-written label keeps its Edit and Undo in a short cell",
+        "url": "https://github.com/astondg/home-dashboard/commit/fd9306a9cbf340da42bee7f60db456d0f3bc37fa",
+        "at": "2026-12-30T23:38:41Z"
+      },
+      {
+        "repo": "astondg/home-dashboard",
+        "label": "JotCal",
+        "message": "1.4.13 release notes: the all-day label crash",
+        "url": "https://github.com/astondg/home-dashboard/commit/1a14c5faac987b608ddacf5fc5aa463e405b3ea8",
+        "at": "2026-12-30T23:33:57Z"
       },
       {
         "repo": "astondg/trip-planner",
@@ -98,27 +119,6 @@
         "message": "fix: show dragged itinerary cards, API key errors and moving clocks, and make E2E runs trustworthy (#1636)",
         "url": "https://github.com/astondg/trip-planner/commit/f4c3f76dd297a72adae5935bb69d68e0dce4ac00",
         "at": "2026-12-30T15:08:23Z"
-      },
-      {
-        "repo": "astondg/home-dashboard",
-        "label": "JotCal",
-        "message": "1.4.12 (versionCode 35): phones no longer mention Calendar week in the week-start row (D-156); release notes",
-        "url": "https://github.com/astondg/home-dashboard/commit/1109420ff00003daa982671eeed0854b1ea12c88",
-        "at": "2026-12-25T15:54:42Z"
-      },
-      {
-        "repo": "astondg/home-dashboard",
-        "label": "JotCal",
-        "message": "Calendar changes list: keep one row per event so a duplicate key cannot crash the sheet",
-        "url": "https://github.com/astondg/home-dashboard/commit/38bdee13d80ec33dedd294b8932f698ffebdbd5b",
-        "at": "2026-12-25T15:54:42Z"
-      },
-      {
-        "repo": "astondg/apple-grove",
-        "label": "TribeRide",
-        "message": "1.4.9: iPhone no longer mentions Calendar week in the week-start row (D-156); release notes",
-        "url": "https://github.com/astondg/apple-grove/commit/d060f2debeec20fec8a2173f94f32b0e0f1bff02",
-        "at": "2026-12-25T15:54:42Z"
       }
     ]
   },
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-31T00:23:28.561Z"
+      "checkedAt": "2026-12-31T06:15:42.038Z"
     },
     {
       "name": "JotCal",
