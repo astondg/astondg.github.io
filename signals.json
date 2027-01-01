@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:10:22.668Z",
+  "generatedAt": "2027-01-01T00:26:09.688Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2026-12-31T12:12:43Z"
+        "pushedAt": "2026-12-31T18:10:23Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(trip): make a just-saved plan read as finished (#1646)",
+        "url": "https://github.com/astondg/trip-planner/commit/474426db7babf434cec748ea84642165391f9757",
+        "at": "2026-12-31T18:34:52Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(onboarding): add a found place in one step, and start each screen from what people told us (#1644)",
         "url": "https://github.com/astondg/trip-planner/commit/5b002c8af954dc519f5d79cb14c44deb96ba74d4",
         "at": "2026-12-31T09:39:45Z"
@@ -91,13 +98,6 @@
         "message": "feat(onboarding): start on a real map that flies to the chosen destination (#1643)",
         "url": "https://github.com/astondg/trip-planner/commit/8b41b1b5a8c87248413bc3e67526e79e80e8f45e",
         "at": "2026-12-31T09:21:37Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(mobile): open a trip on its map on phones, with sharing and planning in reach (#1641)",
-        "url": "https://github.com/astondg/trip-planner/commit/236e4d6e7544e3d7064d3add2a88a97fe9eed1d8",
-        "at": "2026-12-31T08:01:48Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2026-12-31T18:10:21.704Z"
+      "checkedAt": "2027-01-01T00:26:09.057Z"
     },
     {
       "name": "JotCal",
