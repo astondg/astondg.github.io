@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T06:16:26.459Z",
+  "generatedAt": "2027-01-01T12:12:49.275Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2027-01-01T00:26:10Z"
+        "pushedAt": "2027-01-01T06:16:27Z"
       },
       {
         "name": "next-departure",
@@ -81,6 +81,13 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
+        "message": "feat(trip): keep a plan's days on a trip without dates, and take a rough length and month (#1647)",
+        "url": "https://github.com/astondg/trip-planner/commit/2ea975a5913c9fe3fc640cd98bd1210eadf724d6",
+        "at": "2027-01-01T10:49:27Z"
+      },
+      {
+        "repo": "astondg/trip-planner",
+        "label": "aitrips.io",
         "message": "feat(trip): make a just-saved plan read as finished (#1646)",
         "url": "https://github.com/astondg/trip-planner/commit/474426db7babf434cec748ea84642165391f9757",
         "at": "2026-12-31T18:34:52Z"
@@ -91,13 +98,6 @@
         "message": "feat(onboarding): add a found place in one step, and start each screen from what people told us (#1644)",
         "url": "https://github.com/astondg/trip-planner/commit/5b002c8af954dc519f5d79cb14c44deb96ba74d4",
         "at": "2026-12-31T09:39:45Z"
-      },
-      {
-        "repo": "astondg/trip-planner",
-        "label": "aitrips.io",
-        "message": "feat(onboarding): start on a real map that flies to the chosen destination (#1643)",
-        "url": "https://github.com/astondg/trip-planner/commit/8b41b1b5a8c87248413bc3e67526e79e80e8f45e",
-        "at": "2026-12-31T09:21:37Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2027-01-01T06:16:25.734Z"
+      "checkedAt": "2027-01-01T12:12:48.339Z"
     },
     {
       "name": "JotCal",
