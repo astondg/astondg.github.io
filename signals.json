@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T00:21:50.267Z",
+  "generatedAt": "2027-01-02T06:13:35.710Z",
   "version": 1,
   "github": {
     "user": "astondg",
@@ -11,7 +11,7 @@
         "description": "",
         "language": "HTML",
         "stars": 0,
-        "pushedAt": "2027-01-01T18:09:59Z"
+        "pushedAt": "2027-01-02T00:21:51Z"
       },
       {
         "name": "next-departure",
@@ -81,23 +81,23 @@
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "fix(onboarding): give the cookie banner its own room and polish the first screens (#1648)",
-        "url": "https://github.com/astondg/trip-planner/commit/79edaad1994f538ef1d679de8725876da509c6fa",
-        "at": "2027-01-01T21:36:53Z"
+        "message": "feat(billing): an owner's Pro covers everyone on their trips, with a shared AI allowance for guests (#1657)",
+        "url": "https://github.com/astondg/trip-planner/commit/dea4263727ea849424deae88773b1febef1ed46e",
+        "at": "2027-01-02T06:10:49Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(trip): keep a plan's days on a trip without dates, and take a rough length and month (#1647)",
-        "url": "https://github.com/astondg/trip-planner/commit/2ea975a5913c9fe3fc640cd98bd1210eadf724d6",
-        "at": "2027-01-01T10:49:27Z"
+        "message": "chore(deps): replace Dependabot with one combined upgrade every two weeks (#1654)",
+        "url": "https://github.com/astondg/trip-planner/commit/c30236dcd47b49fe873121a09248ee7eada22865",
+        "at": "2027-01-02T04:42:52Z"
       },
       {
         "repo": "astondg/trip-planner",
         "label": "aitrips.io",
-        "message": "feat(trip): make a just-saved plan read as finished (#1646)",
-        "url": "https://github.com/astondg/trip-planner/commit/474426db7babf434cec748ea84642165391f9757",
-        "at": "2026-12-31T18:34:52Z"
+        "message": "feat(billing): sell the Trip Pass on what it improves, not only the limits it lifts (#1653)",
+        "url": "https://github.com/astondg/trip-planner/commit/c403d6b88d72a5f5b492d628a71dee4c723f0d74",
+        "at": "2027-01-02T04:41:50Z"
       },
       {
         "repo": "astondg/home-dashboard",
@@ -128,7 +128,7 @@
       "url": "https://aitrips.io",
       "status": "live",
       "reachable": true,
-      "checkedAt": "2027-01-02T00:21:49.051Z"
+      "checkedAt": "2027-01-02T06:13:35.594Z"
     },
     {
       "name": "JotCal",
